@@ -12,4 +12,9 @@ public class Adopter {
     public int  getAge() {
         return age;
     }
+    public void adoptPet(Pet pet) {
+        if (!pet.isAdopted()) {
+            pet.adopt();
+        }
+    }
 }
