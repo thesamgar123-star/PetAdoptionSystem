@@ -2,19 +2,33 @@ public class pet {
     private String name;
     private String type;
     private int age;
+
     public pet(String name, String type, int age) {
-               this.name = name;
-               this.type = type;
-               this.age = age;
+        this.name = name;
+        this.type = type;
+        this.age = age;
 
     }
+
     public String getName() {
-    return name;
+        return name;
     }
+
     public String getType() {
-    return type;
+        return type;
     }
+
     public int getAge() {
-    return age;
+        return age;
+    }
+
+    private boolean adopted;
+
+    public boolean isAdopted() {
+        return adopted;
+    }
+
+    public void adopt() {
+        adopted = true;
     }
 }
