@@ -8,3 +8,6 @@ Project created step by step.
 ## Stage 2
 - Added Adopter class
 - Started Shelter class
+- ## Stage 3
+- Implemented adoption logic
+- Added main application
