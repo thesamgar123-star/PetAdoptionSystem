@@ -15,6 +15,7 @@ public class Adopter {
     public void adoptPet(Pet pet) {
         if (!pet.isAdopted()) {
             pet.adopt();
+            System.out.println(name+" adopted "+pet.getName());
         }
     }
 }
