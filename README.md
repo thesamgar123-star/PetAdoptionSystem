@@ -11,3 +11,7 @@ Project created step by step.
 - ## Stage 3
 - Implemented adoption logic
 - Added main application
+- ## Stage 4
+- Added main application
+- Output to console
+- Object comparison
