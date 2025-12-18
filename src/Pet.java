@@ -1,9 +1,9 @@
-public class pet {
+public class Pet {
     private String name;
     private String type;
     private int age;
 
-    public pet(String name, String type, int age) {
+    public Pet(String name, String type, int age) {
         this.name = name;
         this.type = type;
         this.age = age;
@@ -13,7 +13,6 @@ public class pet {
     public String getName() {
         return name;
     }
-
     public String getType() {
         return type;
     }
@@ -27,8 +26,8 @@ public class pet {
     public boolean isAdopted() {
         return adopted;
     }
-
     public void adopt() {
         adopted = true;
     }
+
 }
